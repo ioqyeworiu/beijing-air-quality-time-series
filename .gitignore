@@ -1,0 +1,16 @@
+# Môi trường ảo Python và cache
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE (VSCode, PyCharm, etc.)
+.vscode/
+.idea/
+
+# Thư mục gốc chứa file csv nặng (từ Kaggle) không nên đẩy lên để tránh tràn bộ nhớ Git
+data/raw/
+# (Thư mục data/processed/ chứa file csv đã clean rất nhẹ nên được đẩy lên)
+
+# Nếu có file env bảo mật
+.env
